@@ -21,7 +21,7 @@
 
 ---
 
-## 仓库全景地图（5 大模块 + 现场/访谈 + 工具与 Skills）
+## 仓库全景地图（5 大模块 + 玩家图谱 + 小白知识库 + 工具与 Skills）
 
 ### 1. 核心方法论（5 大模块）
 
@@ -34,7 +34,12 @@
 | **[04-org-and-pricing/](04-org-and-pricing/)** | **组织角色与商业定价**：FDE 价值定价、CIO 与 FDE 分工、为什么企业 Agent 是组织命题 | • [FDE 到底值多少钱？这可能不只是一个工资问题](04-org-and-pricing/01-how-much-is-an-fde-worth.md)<br>• [企业内的 Agent 不是一个单纯的技术产品，而是一个组织命题](04-org-and-pricing/02-enterprise-agent-is-an-org-issue.md)<br>• [CIO 负责让 AI 进组织，FDE 负责让 AI 出结果](04-org-and-pricing/03-cio-and-fde.md) |
 | **[05-ai-native-sales-and-leverage/](05-ai-native-sales-and-leverage/)** | **AI-native Sales 与能力复利**：蒸馏 Skill、会议纪要到 Playbook、CRM 与 Ontology 实战 | • [“蒸馏”了我们北美销售负责人的 Skill](05-ai-native-sales-and-leverage/01-distilling-sales-vp-skill.md)<br>• [从会议纪要到 Playbook，中间还差什么？](05-ai-native-sales-and-leverage/02-from-meeting-minutes-to-playbook.md)<br>• [探索 AI-native Sales 过程中的阶段性思考](05-ai-native-sales-and-leverage/03-ai-native-sales-reflections.md)<br>• [从用 AI 到卖 AI，我的销售工作到底变了多少？](05-ai-native-sales-and-leverage/04-from-using-ai-to-selling-ai.md) ⭐<br>• [用 AI 跑通销售工作流之后，我才看懂 CRM 和 Ontology 原来是一件事](05-ai-native-sales-and-leverage/05-crm-and-ontology.md) |
 
-### 2. 一线现场与人物样本
+### 2. 行业玩家图谱与小白知识库（新人 & 生态共建入口）
+
+- **[landscape/ecosystem-players.md](landscape/ecosystem-players.md)（行业玩家与生态位图谱）**：按 5 层生态位（模型与算力底座 → Agent 编排与协作空间 → 专家数据/评测与后训练 → FDE 交付与信任渠道 → AI-native Sales 工作台）梳理公开代表玩家，**欢迎行业玩家通过 PR/Issue 自荐曝光与共建**。
+- **[glossary/beginner-knowledge-base.md](glossary/beginner-knowledge-base.md)（小白知识库｜20 个新人应知应会核心名词）**：用“一句话人话 + 一线避坑 + 延伸阅读”讲透 FDE、POC/Pilot、Eval/Rubric、Post-Training、Ontology、Skill、MCP、Harness、Whole Product 等高频术语。
+
+### 3. 一线现场与人物样本
 
 - **[field-notes/](field-notes/)**：
   - [走进充满褶皱的 AI 现场：读 Kimi 16 家企业观察与我的一线对照](field-notes/01-kimi-16-enterprises-field-notes.md)
@@ -44,12 +49,12 @@
   - [在日本市场做 FDE：AI 落地不是追新，而是走进客户现场](interviews/02-japan-fde-field-notes.md)
   - [从大模型销售到面包店 FDE，真正的 AI 落地，要先看懂一门生意](interviews/03-bakery-fde-business-sense.md)
 
-### 3. 拿来即用的模板（`templates/`）
+### 4. 拿来即用的模板（`templates/`）
 
 - **[一页需求沟通表](templates/one-page-demand-intake.md)**：先检核“信任深度 × 资产敏感度”（Gate 0），再把客户模糊诉求还原成具体任务、证据缺口、责任人与最轻下一步。
 - **[一页 POC 验证契约与启动画布](templates/poc-validation-contract.md)**：投入工程资源前，把决策问题、证据标准、双方投入与退出路径写在一页纸上。
 
-### 4. 可安装的 Agent Skills（`skills/`）
+### 5. 可安装的 Agent Skills（`skills/`）
 
 可直接装进 Claude Code、Codex、Antigravity 等支持 `SKILL.md` 的 Agent 工具，或直接粘贴到对话中使用：
 
@@ -61,6 +66,7 @@
 
 ## 推荐阅读路径
 
+- **如果你是刚入行的新人 / 跨界转型者**：先看 [小白知识库（20 个核心名词）](glossary/beginner-knowledge-base.md) → [行业玩家与生态位图谱](landscape/ecosystem-players.md) → [00-总论](00-thesis-trust-and-alignment.md)。
 - **如果你是 AI B2B 创业者 / 商业化负责人**：先看 `00-总论` → `03-数据、后训练与完整交付生态` → `02-POC 不是免费试用`。
 - **如果你是企业销售 / 售前 / FDE**：先看 `01-需求判断` → `05-从用 AI 到卖 AI` → 安装 `skills/deal-qualification-review`。
 - **如果你在做数据/后训练/生态合作**：直接读 `03-data-post-training-and-ecosystem/` 整组文章。
