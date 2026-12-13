@@ -1,7 +1,7 @@
 ---
 title: 企业内的 Agent 不是一个单纯的技术产品，而是一个组织命题
 date: 2026-06-28
-module: 03-org-pricing-and-ecosystem
+module: 04-org-and-pricing
 status: published-external-link
 original_url: https://mp.weixin.qq.com/s/993JTmLn615ds9MdsThoQw
 ---

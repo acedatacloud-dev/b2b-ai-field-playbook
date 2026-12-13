@@ -2,10 +2,13 @@
 title: "合适的律师，为什么不愿意参与专家数据"
 date: 2026-11-26
 module: 03-data-post-training-and-ecosystem
-status: published
+status: published-refined-2026-12
 ---
 
 # 合适的律师，为什么不愿意参与专家数据
+
+> **Playbook 导读**：这篇写于 2026 年 11 月，回答的是[模块 03 总览](00-overview-data-post-training-ecosystem.md)里的第三个核心问题——**在数据与后训练合作中，怎么团结真正懂行的行业专家？**  
+> 头部律所合伙人拒绝数据公司的理由只有七个字：**「找不到共同利益点」**。这也直接印证了本仓库的[总论](../00-thesis-trust-and-alignment.md)：浅层按小时买单的机制，拿不到最稀缺的核心专业资产。
 
 ![](https://mmbiz.qpic.cn/sz_mmbiz_png/5CRHMjYMTF0oZRuIeQ4rBSiah7aKEZlT3wXDXNhpKVibvPOPVOEiaLdibLObSLqbUicgASZh573suQAPbAjWYLh32ibsLoxd7Cc7Eicia7O6YZx9u6s/640?wx_fmt=png&from=appmsg)
 

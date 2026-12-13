@@ -1,11 +1,13 @@
 ---
 title: "CIO 负责让 AI 进组织，FDE 负责让 AI 出结果"
 date: 2026-08-01
-module: 03-org-pricing-and-ecosystem
-status: draft-ready
+module: 04-org-and-pricing
+status: draft-refined-2026-12
 ---
 
 # CIO 负责让 AI 进组织，FDE 负责让 AI 出结果
+
+> **2026 年底导读**：这篇文章拆解的是企业内部“治理回路（CIO）”与“价值回路（FDE / AI Owner）”的关系。结合本仓库[总论](../00-thesis-trust-and-alignment.md)来看：外部团队之所以很难单独完成企业 AI 深度改造，正是因为没有 CIO 的权限与治理背书、也没有内部业务 Owner 扛结果，外部 FDE 只能停留在外围 Demo 层。
 
 最近听到一场关于 AI 原生商业模式转型的分享，里面有很多熟悉的词：AI native、AI Marketplace、Agent 治理、低代码、FDE、Chief Storyteller、AI Native COE。
 

@@ -1,7 +1,7 @@
 ---
 title: "从会议纪要到 Playbook，中间还差什么？"
 date: 2026-08-20 10:49:13
-module: 04-ai-native-sales-and-leverage
+module: 05-ai-native-sales-and-leverage
 status: published
 ---
 

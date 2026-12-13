@@ -1,7 +1,7 @@
 ---
 title: "用 AI 跑通销售工作流之后，我才看懂 CRM 和 Ontology 原来是一件事"
 date: 2026-12-01 21:23:07
-module: 04-ai-native-sales-and-leverage
+module: 05-ai-native-sales-and-leverage
 status: published
 ---
 

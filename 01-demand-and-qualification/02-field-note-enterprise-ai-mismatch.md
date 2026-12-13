@@ -2,13 +2,14 @@
 title: Field note｜企业 AI 现场里的错位
 date: 2026-05-19
 module: 01-demand-and-qualification
-status: published
+status: published-refined-2026-12
 original_url: https://mp.weixin.qq.com/s/cFsXwYVAhrOEWpfP4wVotw
 ---
 
 # Field note｜企业 AI 现场里的错位
 
-> 那些比“护城河”更接近现场的瞬间。
+> 那些比“护城河”更接近现场的瞬间。  
+> **2026 年底回看注记**：这篇写于 2026 年 5 月，但里面的第 6 条（品牌是风险转移机制）、第 8 条（知识变便宜后责任更显眼）和第 10 条（真正落地力量往往在有老客信用的传统服务商手里），在半年后被一次次验证——它们最终沉淀成了本仓库的[总论：信任基础与利益绑定](../00-thesis-trust-and-alignment.md)。
 
 最近，很多 AI 从业者都在聊一个问题：自己的护城河到底在哪里。
 
@@ -147,3 +148,10 @@ Use Case 可能变成解决方案原型库，PR 贡献者可能是高意向商�
 - 也能识别那些真正愿意把 AI 带进产业现场的人。
 
 技术当然重要，但在企业现场里，真正决定 AI 能不能被用起来的，往往是这些更慢、更具体、也更有人味的东西。
+
+---
+
+## 延伸阅读
+
+- **总论**：[回到 To B 的底层：信任基础、利益绑定，与为什么白手起家越来越难](../00-thesis-trust-and-alignment.md)
+- **实操**：[“我们有 AI 需求”，其实还不算需求](01-demand-signal-vs-qualified.md) · [跟 AI 渠道伙伴聊合作，我想听他讲两单生意](../03-data-post-training-and-ecosystem/02-channel-partners-two-deals.md)

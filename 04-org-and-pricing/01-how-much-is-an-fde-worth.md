@@ -1,12 +1,14 @@
 ---
 title: "FDE 到底值多少钱？这可能不只是一个工资问题"
 date: 2026-08-03
-module: 03-org-pricing-and-ecosystem
-status: published
+module: 04-org-and-pricing
+status: published-refined-2026-12
 original_url: https://mp.weixin.qq.com/s/OLAbj7KVWFX3dBKkRJxonA
 ---
 
 # FDE 到底值多少钱？这可能不只是一个工资问题
+
+> **2026 年底修订说明**：原版发于 2026 年 8 月。本次精修保留核心定价框架，并在文末新增**「外部纯项目制 FDE 的天花板 vs 内部化/深度利益绑定」**的新认知判断，与[总论](../00-thesis-trust-and-alignment.md)对齐。
 
 **从模型能力到产业落地，稀缺的人才到底怎么定价。**
 
@@ -210,6 +212,15 @@ B2B 客户购买的不只是产品功能，也会看你有没有做过类似项�
 
 *图 6｜如果模型到产业的过程很慢，FDE 会长期存在；如果很快，它也可能是一段值得进入的窗口期。*
 
+## 2026 年底补注：为什么外部纯项目制 FDE 的天花板很低？
+
+半年后再回头看“FDE 到底值多少钱”，有一个当时没点透、今天却越来越清晰的分化：
+
+- **外部纯项目制 FDE**：如果只是按人天或一次性项目外包进场，在浅层甲乙方关系下，客户天然不会交出最核心的业务资产、数据权限与长期定价权。这类 FDE 很容易被压成人天外包价，天花板极低。
+- **真正值钱的 FDE，通常只有两种形态**：
+  1. **企业内部 FDE（In-house FDE / 业务 AI Owner）**：原本就站在组织信任链和绩效责任里，能调动内部数据、权限和跨部门资源；
+  2. **深度利益绑定型外部 FDE / 生态伙伴**：通过长期战略绑定、联合生态、收益共享甚至资本层面的深度绑定，让客户愿意把核心业务资产交出来做深度改造（详见[总论](../00-thesis-trust-and-alignment.md)与[模块 03](../03-data-post-training-and-ecosystem/00-overview-data-post-training-ecosystem.md)）。
+
 ## 08｜最后，FDE 到底值多少钱
 
 写到这里，我还是很难给出一个脱离具体场景的统一数字。
@@ -234,7 +245,7 @@ B2B 客户购买的不只是产品功能，也会看你有没有做过类似项�
 
 ---
 
-上一篇：[“我们有 AI 需求”，其实还不算需求](2026-08-02-ai-demand-signal-is-not-qualified-demand.md)
+- **延伸阅读**：[“我们有 AI 需求”，其实还不算需求](../01-demand-and-qualification/01-demand-signal-vs-qualified.md) · [CIO 负责让 AI 进组织，FDE 负责让 AI 出结果](03-cio-and-fde.md) · [数据、后训练与完整交付生态](../03-data-post-training-and-ecosystem/00-overview-data-post-training-ecosystem.md)
 
 *本文来自几个大型企业项目和朋友交流中的匿名观察。涉及具体公司的采购、薪酬和数据使用方式，仍需要以正式合同、公开岗位和当事人确认为准。*
 

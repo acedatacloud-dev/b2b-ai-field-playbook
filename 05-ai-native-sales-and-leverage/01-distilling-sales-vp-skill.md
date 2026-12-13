@@ -1,7 +1,7 @@
 ---
 title: "发布定稿反向校准｜北美销售负责人 Skill 文章"
 date: 2026-05-30
-module: 04-ai-native-sales-and-leverage
+module: 05-ai-native-sales-and-leverage
 status: published
 original_url: https://mp.weixin.qq.com/s/rwtq4FubogtuXOUSdFvtvw
 ---
