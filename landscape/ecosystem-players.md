@@ -17,6 +17,23 @@ status: living-directory
 
 ---
 
+## 五层生态位一张图
+
+```mermaid
+flowchart TB
+    L5["Layer 5｜AI-native Sales 与上下文工作台<br/>Gong · Clozd · Attio · Clay · 本地 Coding Agent 工作台"]
+    L4["Layer 4｜FDE 交付与既有信任渠道（跨过信任门槛）<br/>Palantir · 传统 IT/渠道服务商 · 垂直 ISV · 企业内部 FDE"]
+    L3["Layer 3｜专家数据、评测与后训练（啃下专业验收线）<br/>Scale AI · Mercor · Surge · TalentsAI · 大厂专家库 · 垂直自建网络"]
+    L2["Layer 2｜编排平台与 Agent 工作台（接进日常工作）<br/>Dify · n8n · Copilot/Agentforce · Moxt · Multica · Cherry Studio"]
+    L1["Layer 1｜基础大模型与云底座（算力与智能供给）<br/>云大厂（阿里/火山/腾讯/AWS/Azure）· OpenAI · Anthropic · DeepSeek · Kimi"]
+
+    L1 --> L2
+    L1 --> L3
+    L2 --> L4
+    L3 --> L4
+    L4 --> L5
+```
+
 ## 一、底层模型与云厂商：靠算力、开源心智和既有云合同占位
 
 ### 1. 传统云大厂（阿里云 / 火山引擎 / 腾讯云 / AWS / Azure）

@@ -17,6 +17,18 @@
 
 👉 **先读总论**：[00｜回到 To B 的底层：信任基础、利益绑定，与为什么白手起家越来越难](00-thesis-trust-and-alignment.md)
 
+![企业 AI 落地的底层真相：关系深度决定交付深度](assets/00-thesis/trust-depth-matrix.jpg)
+
+```mermaid
+flowchart LR
+    G0["Gate 0<br/>信任深度 × 资产敏感度"] --> M1["01 需求判断<br/>六道门筛掉伪需求"]
+    M1 --> M2["02 有限验证<br/>POC 契约守住止损线"]
+    M2 --> M3["03 深水区生态<br/>数据 · 后训练 · 团结伙伴"]
+    M3 --> M4["04 组织与定价<br/>CIO 治理 × FDE 出结果"]
+    M4 --> M5["05 能力复利<br/>Skill · Playbook · Ontology"]
+    M5 -. "沉淀信任资产" .-> G0
+```
+
 ---
 
 ## 完整蓝图目录（`✅ 已上线` / `📝 计划更新`）

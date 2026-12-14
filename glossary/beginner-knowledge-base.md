@@ -11,6 +11,14 @@ status: living-reference
 > 一线聊企业 AI 时，经常满屏都是 FDE、POC、Pilot、Eval、Ontology、SOW、Harness、Whole Product……很多词听起来很玄乎，其实拆开都是非常朴素的商业和工程常识。  
 > 这份词典用**“一句话人话 + 一线避坑提醒 + 延伸阅读”**的方式，帮你 15 分钟建立一套和老手对齐的共同语言。
 
+```mermaid
+flowchart LR
+    A["谁在场？<br/>FDE · CIO · Champion"] --> B["值不值得做？<br/>Demand Qualification<br/>Milestone vs Outcome"]
+    B --> C["怎么安全试？<br/>POC · Pilot · SOW<br/>Validation Contract"]
+    C --> D["怎么做到专业级？<br/>专家数据 · Eval · Rubric<br/>Post-Training"]
+    D --> E["怎么长期复用？<br/>Context · Ontology<br/>Skill · MCP · Harness"]
+```
+
 ---
 
 ## 一、角色与组织类
