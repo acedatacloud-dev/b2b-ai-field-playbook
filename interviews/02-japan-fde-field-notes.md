@@ -1,6 +1,6 @@
 ---
 title: "在日本市场做 FDE：AI 落地不是追新，而是走进客户现场｜别处上岸EP07"
-date: 2026-08-01
+date: 2026-05-25
 module: interviews
 status: published
 original_url: https://mp.weixin.qq.com/s/Lh524GdufjDGV2wTSKDPzw
@@ -9,7 +9,7 @@ original_url: https://mp.weixin.qq.com/s/Lh524GdufjDGV2wTSKDPzw
 # 在日本市场做 FDE：AI 落地不是追新，而是走进客户现场｜别处上岸EP07
 
 **作者**: 是LUCKYLEE
-**发布时间**: 
+**发布时间**: 2026-05-25
 **原文链接**: https://mp.weixin.qq.com/s/Lh524GdufjDGV2wTSKDPzw
 
 ---

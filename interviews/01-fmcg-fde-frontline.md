@@ -1,6 +1,6 @@
 ---
 title: "从中台支持到业务前台：一个快消 FDE 的一线观察｜别处上岸EP06"
-date: 2026-08-01
+date: 2026-05-24
 module: interviews
 status: published
 original_url: https://mp.weixin.qq.com/s/skKd0ufgtw_nb9WmKF5neg
@@ -9,7 +9,7 @@ original_url: https://mp.weixin.qq.com/s/skKd0ufgtw_nb9WmKF5neg
 # 从中台支持到业务前台：一个快消 FDE 的一线观察｜别处上岸EP06
 
 **作者**: 是LUCKYLEE
-**发布时间**: 
+**发布时间**: 2026-05-24
 **原文链接**: https://mp.weixin.qq.com/s/skKd0ufgtw_nb9WmKF5neg
 
 ---

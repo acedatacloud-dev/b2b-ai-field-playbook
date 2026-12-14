@@ -27,15 +27,15 @@ Mark any missing item as `unknown`—never assume a missing role, trust level, o
 - **Asset Sensitivity**: `Low (peripheral efficiency)` / `Medium (localized workflow & redacted samples)` / `High (core business data, expert know-how, production system, or post-training)`
 - **Rule**: If Trust Depth is `Cold` while Asset Sensitivity is `High`, flag a **Trust-Asset Mismatch** immediately. Do not recommend a heavy custom proposal or free POC; recommend either narrowing to a low-trust entry wedge or partnering with a channel/ecosystem player who already holds customer trust.
 
-### Six Gates
+### Six Gates (aligned 1-to-1 with Module 01/01)
 Score each gate as `Pass`, `Partial`, `Missing`, or `Blocked` with one line of evidence:
 
-1. **Concrete Business Problem**: Is there a specific, recurring or high-impact workflow, not just "we want to try AI"? (Also flag if standard prompt/workflow suffices instead of custom post-training.)
-2. **Economic & Full-Cost Logic**: Does the expected value/risk reduction plausibly justify total transformation cost (data, integration, evaluation, maintenance)?
-3. **Role & Channel Alignment**: Are the buyer, end-user, champion, procurement channel, and outcome owner identified?
-4. **Data, Eval & System Feasibility**: Are representative samples, acceptance criteria/baseline, and permissions realistically accessible?
-5. **Reciprocal Commitment**: Is the customer willing to invest real time, data, or budget—not only asking for free work?
-6. **Priority & Decision Window**: Is there a clear decision owner and timeline in the current planning cycle?
+1. **Real Business Problem (真实问题)**: Who does this work today, how often, and why is generative AI actually needed (versus rules, BI, or existing software)?
+2. **Value Logic (价值逻辑)**: What is the current baseline, and what specific outcome (cost, quality, speed, risk, or business result) will improve?
+3. **Cost & Budget (成本与预算)**: Where does the budget come from, are total costs (systems, people, data, collaboration) understood, and who has authority to continue or stop?
+4. **Internal Alignment (内部协同)**: Who is the outcome owner, and who can mobilize business, IT, data, security, procurement, and external partners?
+5. **Execution & Verification (执行与验证)**: Can representative data, permissions, interfaces, domain knowledge, human review, and acceptance criteria actually be put in place?
+6. **Ongoing Ownership & Sustainment (持续承接)**: Is leadership committed beyond a one-off pilot, and once live, who will change the workflow, operate the system, and own the outcome?
 
 ## Classification Rules
 
