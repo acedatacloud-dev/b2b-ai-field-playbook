@@ -1,7 +1,7 @@
-# B2B AI Field Playbook｜企业 AI 商业化与一线落地工作台
+# B2B AI Field Playbook｜重新思考 AI 时代的 To B 商业化
 
 > 一份持续更新的开源一线手册：写给 B2B AI 创业者、FDE、企业销售/售前、数据与后训练从业者，以及企业内部 AI 推进者。  
-> A living, field-driven playbook, template kit, and Agent Skill library built from real enterprise AI sales, partner ecosystems, and deployment trenches.
+> Rethinking B2B Commercialization in the AI Era — a living, field-driven playbook, template kit, and Agent Skill library.
 
 ---
 

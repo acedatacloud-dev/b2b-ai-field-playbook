@@ -7,7 +7,7 @@ status: living-thesis
 
 # 总论｜回到 To B 的底层：信任基础、利益绑定，与为什么白手起家越来越难
 
-> 这是整个 `b2b-ai-field-playbook` 在 **2026 年底** 的核心认知底座。  
+> 这是《重新思考 AI 时代的 To B 商业化（`b2b-ai-field-playbook`）》在 **2026 年底** 的核心认知底座。  
 > 仓库里所有关于需求判断、POC 边界、数据与后训练、FDE 定价与 AI-native Sales 的战术，都建立在这份判断之上。
 
 ---
